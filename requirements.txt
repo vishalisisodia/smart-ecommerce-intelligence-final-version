@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit
+statsmodels
+mlxtend
+openpyxl
+joblib
+pytest
+jupyter
+python-calamine>=0.2
+pyarrow>=14
